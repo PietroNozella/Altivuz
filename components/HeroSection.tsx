@@ -135,7 +135,7 @@ export default function HeroSection() {
 
         {/* Overlay menu mobile */}
         <div
-          className={`fixed inset-0 top-14 z-40 bg-white/95 backdrop-blur-lg transition-opacity duration-200 lg:hidden ${menuOpen ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"}`}
+          className={`fixed inset-0 top-14 z-40 bg-[#F4F9FF] transition-opacity duration-200 lg:hidden ${menuOpen ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"}`}
           aria-hidden={!menuOpen}
         >
           <div className="flex flex-col gap-1 px-4 py-6">
@@ -144,12 +144,12 @@ export default function HeroSection() {
                 key={item.href}
                 href={item.href}
                 onClick={closeMenu}
-                className="flex min-h-[44px] items-center rounded-xl px-4 py-3 text-base font-semibold text-[#5B5B5B] hover:bg-gray-100 hover:text-gray-900"
+                className="flex min-h-[44px] items-center rounded-xl px-4 py-3 text-base font-semibold text-[#5B5B5B] hover:bg-white/80 hover:text-gray-900"
               >
                 {item.label}
               </Link>
             ))}
-            <div className="mt-4 flex flex-col gap-2 border-t border-gray-100 pt-4">
+            <div className="mt-4 flex flex-col gap-2 border-t border-[#1C56A2]/15 pt-4">
               <Link
                 href="/login"
                 onClick={closeMenu}
