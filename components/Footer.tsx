@@ -37,6 +37,9 @@ export default function Footer() {
             >
               comercial@altivuz.com.br
             </a>
+            <p className="mt-6 text-left text-xs text-gray-500">
+              © 2025 | <span className="font-bold text-gray-700">Altivuz</span> | Todos os direitos reservados
+            </p>
           </div>
 
           {/* Navegação */}
@@ -76,11 +79,6 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-
-        {/* Copyright */}
-        <p className="mt-12 border-t border-gray-100 pt-8 text-left text-xs text-gray-500">
-          © 2025 | <span className="font-bold text-gray-700">Altivuz</span> | Todos os direitos reservados
-        </p>
       </div>
     </footer>
   );
