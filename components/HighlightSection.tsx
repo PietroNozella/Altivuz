@@ -11,9 +11,9 @@ export default function HighlightSection({
   backgroundImage = DEFAULT_BACKGROUND,
 }: HighlightSectionProps) {
   return (
-    <section className="px-4 py-12 sm:px-6 lg:px-8">
+    <section className="px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
       <div className="mx-auto max-w-6xl">
-        <div className="relative min-h-[320px] overflow-hidden rounded-3xl shadow-xl md:min-h-[380px]">
+        <div className="relative min-h-[280px] overflow-hidden rounded-2xl shadow-xl sm:min-h-[320px] sm:rounded-3xl md:min-h-[380px]">
           {/* Imagem de fundo (cobre toda a área) */}
           <Image
             src={backgroundImage}
@@ -26,23 +26,23 @@ export default function HighlightSection({
           />
 
           {/* Conteúdo à esquerda sobre o fundo */}
-          <div className="relative z-10 flex min-h-[320px] flex-col justify-center p-10 md:min-h-[380px] md:max-w-[55%] md:p-20">
-            <div className="relative mb-6 h-11 w-11">
+          <div className="relative z-10 flex min-h-[280px] flex-col justify-center p-5 sm:min-h-[320px] sm:p-8 md:min-h-[380px] md:max-w-[55%] md:p-12 lg:p-20">
+            <div className="relative mb-4 h-9 w-9 sm:mb-6 sm:h-11 sm:w-11">
               <Image
                 src="/logo-z.png"
                 alt=""
                 fill
                 className="object-contain"
-                sizes="44px"
+                sizes="(max-width: 640px) 36px, 44px"
                 aria-hidden
               />
             </div>
-            <h2 className="text-left text-2xl font-normal leading-tight text-white sm:text-3xl md:text-[1.75rem] lg:text-4xl">
+            <h2 className="text-left text-xl font-normal leading-tight text-white sm:text-2xl md:text-3xl lg:text-4xl">
               <span className="block">Seu Próximo Passo</span>
               <span className="block">Rumo à <span className="font-bold">Independência</span></span>
               <span className="block font-bold">Financeira</span>
             </h2>
-            <p className="mt-5 max-w-lg text-sm leading-relaxed text-white/90 sm:text-base">
+            <p className="mt-3 max-w-lg text-sm leading-relaxed text-white/90 sm:mt-5 sm:text-base">
               Oferecemos um ambiente completo de educação e análise de
               investimentos em renda variável, com conteúdos exclusivos
               elaborados por nosso time de profissionais.

@@ -17,15 +17,15 @@ const withAltivuz = [
 
 export default function ComparisonSection() {
   return (
-    <section className="bg-gray-50/50 px-4 py-16 sm:px-6 lg:px-8">
+    <section className="bg-gray-50/50 px-4 py-10 sm:px-6 sm:py-16 lg:px-8">
       <div className="mx-auto max-w-6xl">
-        <h2 className="text-center text-2xl font-normal leading-tight text-gray-900 sm:text-3xl lg:text-4xl">
+        <h2 className="text-center text-xl font-normal leading-tight text-gray-900 sm:text-2xl md:text-3xl lg:text-4xl">
           O <span className="font-bold">mercado financeiro</span> está cheio de ruído. <span className="font-bold">A Altivuz traz clareza.</span>
         </h2>
 
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 md:items-stretch lg:gap-8">
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:mt-10 sm:gap-6 md:grid-cols-2 md:items-stretch lg:gap-8">
           {/* Card Esquerdo — Sem a Altivuz */}
-          <div className="flex flex-col rounded-2xl border border-gray-100 bg-white p-6 shadow-lg sm:p-8">
+          <div className="flex flex-col rounded-2xl border border-gray-100 bg-white p-5 shadow-lg sm:p-8">
             <h3 className="text-lg font-normal text-gray-900 sm:text-xl">
               Sem a <span className="font-bold">Altivuz</span>
             </h3>
@@ -47,7 +47,7 @@ export default function ComparisonSection() {
           </div>
 
           {/* Card Direito — Com a Altivuz */}
-          <div className="flex flex-col rounded-2xl bg-[#0f1729] p-6 shadow-xl sm:p-8">
+          <div className="flex flex-col rounded-2xl bg-[#0f1729] p-5 shadow-xl sm:p-8">
             <h3 className="text-lg font-normal text-white sm:text-xl">
               Com a <span className="font-bold">Altivuz</span>
             </h3>
