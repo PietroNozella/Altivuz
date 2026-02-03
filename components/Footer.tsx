@@ -41,13 +41,13 @@ export default function Footer() {
 
           {/* Navegação */}
           <div>
-            <h3 className="text-sm font-bold text-gray-900">Navegação</h3>
+            <h3 className="text-2xl font-semibold text-gray-900">Navegação</h3>
             <ul className="mt-4 space-y-2">
               {navLinks.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-gray-600 hover:text-gray-900"
+                    className="text-sm font-normal text-[#707070] hover:text-gray-900"
                   >
                     {item.label}
                   </Link>
@@ -58,7 +58,7 @@ export default function Footer() {
 
           {/* Redes sociais */}
           <div>
-            <h3 className="text-sm font-bold text-gray-900">Social</h3>
+            <h3 className="text-2xl font-semibold text-gray-900">Social</h3>
             <ul className="mt-4 space-y-2">
               {socialLinks.map((item) => (
                 <li key={item.label}>
@@ -66,7 +66,7 @@ export default function Footer() {
                     href={item.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm text-gray-600 hover:text-gray-900"
+                    className="inline-flex items-center gap-1.5 text-sm font-normal text-[#707070] hover:text-gray-900"
                   >
                     {item.label}
                     <ExternalLink className="h-3.5 w-3.5 text-sky-500" aria-hidden />
@@ -78,7 +78,7 @@ export default function Footer() {
         </div>
 
         {/* Copyright */}
-        <p className="mt-12 border-t border-gray-100 pt-8 text-xs text-gray-500">
+        <p className="mt-12 border-t border-gray-100 pt-8 text-left text-xs text-gray-500">
           © 2025 | <span className="font-bold text-gray-700">Altivuz</span> | Todos os direitos reservados
         </p>
       </div>
