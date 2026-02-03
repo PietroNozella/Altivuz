@@ -24,7 +24,7 @@ const plans = [
 
 export default function PricingSection() {
   return (
-    <section className="bg-[#0a0f1a] px-4 py-16 sm:px-6 lg:px-8 lg:pr-[164px]">
+    <section className="bg-[#0a0f1a] px-4 py-16 sm:px-6 lg:pl-8 lg:pr-[164px]">
       <div className="mx-auto max-w-6xl">
         {/* Header: título à esquerda, parágrafo à direita */}
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:items-start">
